@@ -1,0 +1,28 @@
+# Ultron Notion-ChatGPT Discord Bot Requirements
+
+# Discord library
+discord.py>=2.3.0
+
+# Notion API client
+notion-client>=2.2.1
+
+# OpenAI API (ChatGPT)
+openai>=1.12.0
+
+# Anthropic API (Claude)
+anthropic>=0.18.0
+
+# Async HTTP client (required by discord.py)
+aiohttp>=3.9.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Optional: Better JSON handling
+orjson>=3.9.0
+
+# Optional: Structured logging
+structlog>=24.1.0
+
+# Optional: Performance monitoring
+py-spy>=0.3.14
